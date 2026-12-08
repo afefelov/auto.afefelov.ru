@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c30">
+  <meta name="description" content="Продаётся белый Land Rover Discovery 4 2011 года. Бензин, пробег 109 000 км, цена 3 300 000 ₽. Фотографии и связь с продавцом.">
+  <title>Land Rover Discovery 4 — 2011, 109 000 км</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="assets/photos/9322.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="wordmark" href="#car" aria-label="Land Rover Discovery 4">DISCOVERY <b>4</b></a>
+    <nav aria-label="Навигация по странице"><a href="#gallery">Фотографии</a><a href="#details">Характеристики</a><a href="#contact">Контакты <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="car" aria-labelledby="model">
+      <div class="intro">
+        <p class="eyebrow"><span class="dot"></span> Частная продажа</p>
+        <h1 id="model"><small>Land Rover</small>Discovery <em>4</em></h1>
+        <p class="summary">2011 год <i>·</i> 109 000 км <i>·</i> Бензин</p>
+        <div class="offer"><p class="price">3 300 000 <span>₽</span></p><a class="cta" href="#contact">Договориться об осмотре <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <section id="gallery" class="gallery" aria-label="Фотогалерея автомобиля" aria-roledescription="карусель" tabindex="0">
+        <figure>
+          <div class="stage">
+            <button type="button" class="photo-open" aria-label="Открыть фотографию целиком"><img id="photo" src="assets/photos/9322.webp" alt="Белый Discovery 4 спереди в три четверти на заснеженной дороге" fetchpriority="high"></button>
+            <button class="expand icon" type="button" aria-label="Развернуть фотографию">⛶</button>
+            <div class="arrows"><button type="button" class="icon prev" aria-label="Предыдущая фотография">←</button><button type="button" class="icon next" aria-label="Следующая фотография">→</button></div>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true"><span id="caption">Вид спереди в три четверти</span><span class="counter"><b id="number">01</b> / 19</span></figcaption>
+        </figure>
+        <div class="thumbs" id="thumbs" aria-label="Выбор фотографии"></div>
+      </section>
+    </section>
+    <section class="details wrap" id="details" aria-labelledby="details-title">
+      <h2 id="details-title">Об автомобиле</h2>
+      <dl>
+        <div><dt>Год выпуска</dt><dd>2011</dd></div><div><dt>Пробег</dt><dd>109 000 км</dd></div><div><dt>Топливо</dt><dd>Бензин</dd></div>
+        <div><dt>Кузов</dt><dd>Внедорожник</dd></div><div><dt>Коробка передач</dt><dd>Автомат</dd></div><div><dt>Цвет кузова</dt><dd>Белый</dd></div>
+      </dl>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner"><div><p class="eyebrow">Land Rover Discovery 4</p><h2 id="contact-title">Посмотреть вживую</h2><p>Свяжитесь с продавцом, чтобы выбрать время осмотра.</p></div>
+      <div class="contact-actions"><a href="tel:+79221690468" aria-label="Позвонить продавцу по номеру +7 922 169-04-68">+7 922 169-04-68 <span aria-hidden="true">↗</span></a><a href="https://t.me/afefelov">Написать в Telegram <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-label="Полноэкранный просмотр фотографий">
+    <button class="close icon" type="button" aria-label="Закрыть просмотр" autofocus>×</button>
+    <img id="large-photo" alt="">
+    <div class="viewer-bar"><button type="button" class="icon prev" aria-label="Предыдущая фотография">←</button><span id="large-caption" aria-live="polite"></span><button type="button" class="icon next" aria-label="Следующая фотография">→</button></div>
+  </dialog>
+</body>
+</html>
