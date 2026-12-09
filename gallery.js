@@ -46,12 +46,11 @@ function select(index) {
   photo.src = file(id);
   photo.alt = caption;
   photo.classList.toggle('portrait', [9323, 9324, 9328, 9331, 9336, 9337, 9339].includes(id));
-  document.querySelector('#caption').textContent = caption;
   document.querySelector('#number').textContent = String(current + 1).padStart(2, '0');
   if (viewer.open) {
     large.src = file(id);
     large.alt = caption;
-    document.querySelector('#large-caption').textContent = (current + 1) + ' / ' + photos.length + ' · ' + caption;
+    document.querySelector('#large-counter').textContent = (current + 1) + ' / ' + photos.length;
   }
   Array.from(strip.children).forEach((button, i) => button.setAttribute('aria-pressed', String(i === current)));
   const selected = strip.children[current].getBoundingClientRect();
